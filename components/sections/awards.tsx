@@ -1,10 +1,33 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Award, ExternalLink, Lightbulb, Users } from "lucide-react";
+import { Award, ExternalLink, Lightbulb, Presentation, Users } from "lucide-react";
 import Image from "next/image";
 
 const achievements = [
+  {
+    title: "Keynote - COMSOL Conference 2026",
+    year: "2026",
+    label: "COMSOL Conference | Bengaluru",
+    cover: {
+      tag: "COMSOL",
+      heading: "Conference Keynote",
+      text: "Advanced Multiphysics Modeling for Aftertreatment Systems.",
+    },
+    icon: Presentation,
+    summary:
+      "Presented \"Advanced Multiphysics Modeling for Aftertreatment Systems\" at the COMSOL Conference 2026 in Bengaluru, sharing two industrial applications of multiphysics simulation for cleaner powertrains.",
+    details: [
+      "Microwave-assisted DPF regeneration: coupling electromagnetics, heat transfer, and fluid flow to study soot oxidation and regeneration efficiency.",
+      "Exhaust corrosion prediction: combining fluid dynamics, species transport, evaporation, and chemistry to locate corrosion-prone regions.",
+    ],
+    links: [
+      {
+        label: "Keynote highlights on LinkedIn",
+        href: "https://www.linkedin.com/posts/atul-kraj_comsol-conference-2026-keynote-simulation-driven-ugcPost-7534170508573966337-UM69/",
+      },
+    ],
+  },
   {
     title: "SWE Innovator - Patent Recognition Award",
     year: "2025",
@@ -29,6 +52,11 @@ const achievements = [
     title: "CII Industry-Academia Partnership",
     year: "2025",
     label: "Industry + University Collaboration",
+    cover: {
+      tag: "CII",
+      heading: "Industry + Academia",
+      text: "Cummins x IIT Dharwad collaboration featured in the 2025 compendium.",
+    },
     icon: Lightbulb,
     summary:
       "Cummins Technologies India Private Limited is featured in the CII Industry-Academia Partnership Compendium 2025 for the IIT Dharwad collaboration on urea dosing and droplet-wall interaction dynamics.",
@@ -61,6 +89,10 @@ const achievements = [
       "Focus area: physics-driven predictive AI, generative AI, and simulation-led engineering transformation.",
     ],
     links: [
+      {
+        label: "Event coverage - DailyCADCAM",
+        href: "https://dailycadcam.com/dep-meshworks-aiworks-conclave-2026-pune-a-glimpse-into-the-future-of-ai-driven-engineering/",
+      },
       {
         label: "DEP AIWorks",
         href: "https://depusa.com/index.php/aiworks",
@@ -119,17 +151,15 @@ export default function Awards() {
                       />
                     ) : (
                       <div className="flex h-full flex-col justify-between bg-[linear-gradient(135deg,hsl(var(--foreground))_0%,hsl(var(--neutral-700))_58%,hsl(var(--accent-blue-700))_100%)] p-5 text-background">
-                        <div className="flex items-center justify-between text-[11px] uppercase tracking-wider text-background/70">
-                          <span>CII</span>
-                          <span>{achievement.year}</span>
+                        <div className="flex items-center justify-end text-[11px] uppercase tracking-wider text-background/70">
+                          <span>{achievement.cover?.tag}</span>
                         </div>
                         <div>
                           <p className="mb-2 font-serif text-2xl font-bold leading-tight">
-                            Industry + Academia
+                            {achievement.cover?.heading}
                           </p>
                           <p className="text-xs leading-relaxed text-background/75">
-                            Cummins x IIT Dharwad collaboration featured in the
-                            2025 compendium.
+                            {achievement.cover?.text}
                           </p>
                         </div>
                         <div className="h-1 w-20 bg-background/80" />

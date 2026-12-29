@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Linkedin, Mail, Twitter } from 'lucide-react';
+import { GraduationCap, Linkedin, Mail, Twitter } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -64,6 +64,15 @@ export default function Footer() {
                 aria-label="Twitter"
               >
                 <Twitter className="h-4 w-4" />
+              </a>
+              <a
+                href="https://scholar.google.com/citations?user=d5MglmoAAAAJ&hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-md border border-background/15 p-2 text-background/70 transition-colors hover:text-background"
+                aria-label="Google Scholar"
+              >
+                <GraduationCap className="h-4 w-4" />
               </a>
               <a
                 href="mailto:ambarishkhot11@gmail.com"

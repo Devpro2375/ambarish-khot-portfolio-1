@@ -2,7 +2,7 @@
 
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { ArrowRight, Calendar } from 'lucide-react';
+import { ArrowRight, Calendar, GraduationCap } from 'lucide-react';
 import Link from 'next/link';
 
 const fallbackArticles = [
@@ -60,6 +60,15 @@ export default function Insights() {
             Technical insights on computational fluid dynamics, emission control
             systems, and systematic innovation methodologies.
           </p>
+          <a
+            href="https://scholar.google.com/citations?user=d5MglmoAAAAJ&hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 inline-flex items-center gap-2 rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
+          >
+            <GraduationCap className="h-4 w-4" />
+            View all publications on Google Scholar
+          </a>
         </motion.div>
 
         <div className="divide-y divide-border">
